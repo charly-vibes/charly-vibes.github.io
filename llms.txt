@@ -13,16 +13,23 @@ The CLIs and shared infrastructure that hold everything together: capture contex
 - [wai](https://charly-vibes.github.io/wai/): Gestor de flujos de trabajo para desarrollo asistido por IA.
 - [fabbro](https://charly-vibes.github.io/fabbro/): Herramienta CLI para revisar y anotar código generado por LLMs. Local-first, sin servidores.
 - [dont](https://charly-vibes.github.io/dont/): CLI para obligar a agentes a fundamentar sus afirmaciones. Primero el grounding, después el verbo.
-- [espectacular](https://github.com/charly-vibes/espectacular): Capa de verificación de comportamiento para el ecosistema de desarrollo IA de charly.
-- [testaruda](https://github.com/charly-vibes/testaruda): Motor de selección de tests con semiring de procedencia. Dado un cambio de código, computa los tests afectados.
-- [pretender](https://github.com/charly-vibes/pretender): Análisis de código basado en tree-sitter que genera reportes SARIF.
-- [vampiro](https://github.com/charly-vibes/vampiro): Rust CLI that checks whether code composes correctly across call, module, effect, law, retry, resource, and trust boundaries.
-- [crua](https://github.com/charly-vibes/crua): Rust CLI, in specification stage, that checks whether code respects the raw hardware and runtime cost model it executes on — cache-line layout, type stability, concurrency models, lock/STM contention.
-- [livin](https://github.com/charly-vibes/livin): Rust CLI, in specification stage, that checks whether a test suite actually exercises the boundary values a code's own shape implies: zero, empty, singleton, duplicate, overflow, every arm of a sum type.
-- [whisper](https://github.com/charly-vibes/whisper): Rust CLI making the incitaciones `whisper` skill deterministic: canonical repo keys, idempotent knowledge entries, budget-bounded context serving. The command is `turu`.
+- [specodelic](https://charly-vibes.github.io/specodelic/): Markdown spec format (Intent / Constraints / Model / Properties) and the `spk` CLI that lints, compiles, and verifies it.
+- [espectacular](https://charly-vibes.github.io/espectacular/): Capa de verificación de comportamiento para el ecosistema de desarrollo IA de charly.
+- [testaruda](https://charly-vibes.github.io/testaruda/): Motor de selección de tests con semiring de procedencia. Dado un cambio de código, computa los tests afectados.
+- [pretender](https://charly-vibes.github.io/pretender/): Análisis de código basado en tree-sitter que genera reportes SARIF.
+- [vampiro](https://charly-vibes.github.io/vampiro/): Rust CLI that checks whether code composes correctly across call, module, effect, law, retry, resource, and trust boundaries.
+- [wild](https://charly-vibes.github.io/wild/): Machine-checked compatibility and composition of software components, modelled as a category of contracts.
+- [crua](https://charly-vibes.github.io/crua/): Rust CLI, in specification stage, that checks whether code respects the raw hardware and runtime cost model it executes on — cache-line layout, type stability, concurrency models, lock/STM contention.
+- [livin](https://charly-vibes.github.io/livin/): Rust CLI, in specification stage, that checks whether a test suite actually exercises the boundary values a code's own shape implies: zero, empty, singleton, duplicate, overflow, every arm of a sum type.
+- [sunset](https://github.com/charly-vibes/sunset): Local document extraction: PDF to searchable text with verifiable source references, so every passage can be checked against the original page.
+- [bajan](https://charly-vibes.github.io/bajan/): Spec-driven knowledge-graph pipeline CLI — ingest sources, extract claims, query the graph. SQLite-backed triple store.
+- [whisper](https://charly-vibes.github.io/whisper/): Rust CLI making the incitaciones `whisper` skill deterministic: canonical repo keys, idempotent knowledge entries, budget-bounded context serving. The command is `turu`.
 - [fck](https://github.com/charly-vibes/fck): A kit of four skills for coding agents — blunt diagnosis when the frustration is aimed at the machine. A reading of Le Guin applied to how we talk to AI.
+- [funkalization](https://charly-vibes.github.io/funkalization/): Visual semantic design workspace: typed proposals, guarded decisions, and scoped evidence with read-only derived views.
+- [gently](https://charly-vibes.github.io/gently/): Rust port of Perl's Graph::Easy — parse, lay out, and render graphs as ASCII art, boxart, HTML, or DOT.
 - [genesis](https://charly-vibes.github.io/genesis/): Shared Rust crate of cross-cutting CLI/AIX/self-healing infrastructure for the charly-vibes tool suite — the common foundation the puzzle needed.
-- [dulce-de-leche](https://github.com/charly-vibes/dulce-de-leche): One command to install, configure, and update every charly-vibes tool. Repo root stays clean — everything lives under `.ddl/`.
+- [evallerina](https://github.com/charly-vibes/evallerina): Eval battery for the dulce-de-leche tool family — measures empirically whether LLM agents read and act on the suite's AIX output channels.
+- [dulce-de-leche](https://charly-vibes.github.io/dulce-de-leche/): One command to install, configure, and update every charly-vibes tool. Repo root stays clean — everything lives under `.ddl/`.
 
 ### The writing
 
@@ -44,8 +51,10 @@ Experiments without a master plan: web, mobile, and desktop apps, plus a few loo
 - [atril](https://charly-vibes.github.io/atril/): Web viewers for the wai ecosystem. Comfortable reading of specs and issues.
 - [jams](https://charly-vibes.github.io/jams/llms.txt): Small apps, one-day experiments, for understanding tools directly and almost brutally.
 - [nayra](https://charly-vibes.github.io/nayra/llms.txt): Deep-time timeline visualization. 10,000+ events at 60 FPS, microseconds to billions of years.
-- [superficies](https://github.com/charly-vibes/superficies): Design catalog for exploring orthogonal web-design dimensions via live preview.
+- [superficies](https://charly-vibes.github.io/superficies/): Design catalog for exploring orthogonal web-design dimensions via live preview.
+- [tambor](https://charly-vibes.github.io/tambor/): Strict-TypeScript UI library: UI as a pure function of state, invalid combinations fail at compile time. Port of membrane, with a live demo.
 - [tRAGar](https://github.com/charly-vibes/tRAGar): Client-side Retrieval-Augmented Generation in the browser using transformers.js.
+- [wanna](https://charly-vibes.github.io/wanna/): Spec-first conformance harness: the specodelic corpus is the source of truth and every property is bound to a runnable contract test.
 - [miblioteca](https://github.com/charly-vibes/miblioteca): Bookshelf Spine Capture. TypeScript PWA for cataloging books from spine photos.
 
 #### Mobile
@@ -67,10 +76,11 @@ Experiments without a master plan: web, mobile, and desktop apps, plus a few loo
 
 ### Distribution
 
-Package repositories for installing the tools: the Homebrew tap and the Scoop bucket. The dulce-de-leche CLI (ddl) automates what these repos expose.
+Package repositories for installing the tools: the Homebrew tap, the Scoop bucket, and the Flathub submission. The dulce-de-leche CLI (ddl) automates what these repos expose.
 
 - [homebrew-charly](https://github.com/charly-vibes/homebrew-charly): Tap de Homebrew para las herramientas de charly-vibes.
 - [scoop-charly](https://github.com/charly-vibes/scoop-charly): Bucket de Scoop para las herramientas de charly-vibes.
+- [flathub](https://github.com/charly-vibes/flathub): Fork of flathub/flathub for the issue tracker and the fotos Flathub submission.
 
 ## Authorship
 
